@@ -1,4 +1,4 @@
-## Dependencies
+This is the list of the dependencies:
 -  [Square OkHttp](https://github.com/square/okhttp)
 -  [JUnit](https://github.com/junit-team/junit4)
 -  [Jsoup](https://github.com/jhy/jsoup)
