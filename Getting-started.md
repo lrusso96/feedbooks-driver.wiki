@@ -48,9 +48,3 @@ dependencies {
     implementation 'com.github.lrusso96:feedbooks-driver
 }
 ```
-
-### Examples
-```
-Feedbooks feedbooks = new FeedbooksBuilder().addLanguage(Language.ITALIAN).build();
-feedbooks.search("Carroll");
- ```
