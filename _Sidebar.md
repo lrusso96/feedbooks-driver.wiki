@@ -2,8 +2,8 @@
 # Overview
 [Home](Home)
 
-[Getting started](Getting-started)
-
-[Dependencies](Dependencies)
-
-[Examples](Examples)
+## Getting started
+* [Prerequisites](Prerequisites)
+    * [Dependencies](Dependencies)
+* [Add to your project](Add-to-your-project)
+* [Examples](Examples)
